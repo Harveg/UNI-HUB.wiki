@@ -13,7 +13,7 @@ _Es lässt sich in für eine beliebige Anlage konfigurieren und bietet die Mögl
 * Universelle Temperatur- und Feuchtigkeitssensoren: Anschluss von bis zu 3x DS18B20 Temperatursensoren oder 1Х DHT22 Feuchtigkeitssensor. (Siehe Erweiterungen)
 * Universelle Beständigkeit: Obwohl es kein Gehäuse gibt, schützt die transparente Isolierabdeckung über dem Chip diesen während seiner langen Arbeitszeit vor hoher Feuchtigkeit, Staub und der Gefahr von Kurzschlüssen.
 
-ADC: Analog-to-Digital Converter -> Analog-Digital-Wandler: Umsetzung analoger Eingangssignale in einen digitalen Datenstrom zum Speichern oder Weiterverarbeiten.
+ADC: <mark>Analog-to-Digital Converter</mark> -> Analog-Digital-Wandler: Umsetzung analoger Eingangssignale in einen digitalen Datenstrom zum Speichern oder Weiterverarbeiten.
 
 ![Shelly UNI](https://www.shelly-support.eu/index.php?attachment/11350-shelly-uni-anschluss-2-png/)
 ### UNI-Breakout (RJ11/RJ12 6P6C Jack 4-Way Buss Breakout)
