@@ -39,7 +39,7 @@ RJ-12           |6                      |6             |6P6C     |![Typ RJ12](ht
 ## Varianten
 Es stehen verschiedene Varianten des UNI-HUB zur Verfügung welche sich in ihrer Projektierung unterscheiden damit verschiedene Anwendungsfälle abgedeckt werden können:  
 
-**Anschlüsse**     |  **Beschreibung**      | **UNI-HUB**  | **UNI-HUB-HT**   | **UNI-HUB-R**
+**Anschlüsse**     |  **Beschreibung**      | **UNI-HUB**  | **UNI-HUB-HT**   | **UNI-HUB-R**  
 -------------------|------------------------|--------------|------------------|-----------------|-------
 1. DATA_Sensor  (3)| 1-Wire Bus - 3 Geräte  | NO           | YES (3xTemp.)    | YES (3xTemp.)   |
 2. DATA_GND     (4)| Bezugs-GND für ADC     | NO           | YES              | YES             |
