@@ -36,4 +36,16 @@ RJ-12           |6                      |6             |6P6C     |![Typ RJ12](ht
 
 ***
 
-## Erweiterungen
+## Varianten
+Es stehen verschiedene Varianten des UNI-HUB zur Verfügung welche sich in ihrer Projektierung unterscheiden damit verschiedene Anwendungsfälle abgedeckt werden können:  
+
+**Anschlüsse**     |  **Beschreibung**      | **UNI-HUB**  | **UNI-HUB-HT**   | **UNI-HUB-R**
+-------------------|------------------------|--------------|------------------|-----------------|-------
+1. DATA_Sensor  (3)| 1-Wire Bus - 3 Geräte  | NO           | YES (3xTemp.)    | YES (3xTemp.)   |
+2. DATA_GND     (4)| Bezugs-GND für ADC     | NO           | YES              | YES             |
+3. VCC          (5)| Speisung Erweiterung   | YES          | YES (ext. Sensor)| YES             |
+4. ADC_IN       (6)| Eingang für analog Sig.| NO           | YES (ext. Sensor)| YES             |
+5. IN 1 (Klemme)   | Eingang pot.-Frei 2-36V| YES          | YES (ext. Sensor)| YES             |
+6. IN 2 (Klemme)   | Eingang pot.-Frei 2-36V| YES          | NO               | YES             |
+7. OUT 1 (Schn.Kl.)| Ausgang pot.-Frei 24V  | YES          | NO               | YES             |
+8. OUT 2 (Schn.Kl.)| Ausgang pot.-Frei 24V  | YES          | NO               | YES             |
