@@ -39,15 +39,15 @@ RJ-12           |6                      |6             |6P6C     |![Typ RJ12](ht
 ## Varianten
 Es stehen verschiedene Varianten des UNI-HUB zur Verfügung welche sich in ihrer Projektierung unterscheiden damit verschiedene Anwendungsfälle abgedeckt werden können:  
 
-**Anschlüsse**   |  **Beschreibung**       | **UNI-HUB**  | **UNI-HUB-HT**    | **UNI-HUB-R**   | **UNI-HUB-X**
------------------|-------------------------|--------------|-------------------|-----------------|---------------
-DATA_Sensor (3)  | 1-Wire Bus - 3 Geräte   | NO           | YES (3xTemp.)     | YES (3xTemp.)   |
-DATA_GND (4)     | Bezugs-GND für ADC      | NO           | YES               | YES             |
-VCC (5)          | Speisung Erweiterung    | YES          | YES (ext. Sensor) | YES             |
-ADC_IN (6)       | Eingang für analog Sig. | NO           | YES (ext. Sensor) | YES             |
-IN 1 (Klemme)    | Eingang pot.-Frei 2-36V | YES          | YES (ext. Sensor) | YES             |
-IN 2 (Klemme)    | Eingang pot.-Frei 2-36V | YES          | NO                | YES             |
-OUT 1 (Schn.Kl.) | Ausgang pot.-Frei 24V   | YES          | NO                | YES             |  
-OUT 2 (Schn.Kl.) | Ausgang pot.-Frei 24V   | YES          | NO                | YES             |
+**Anschlüsse**   |  **Beschreibung**       | **UNI-HUB**  | **UNI-HUB-HT**    | **UNI-HUB-R**   | **UNI-HUB-CO2**   | **UNI-HUB-X**
+-----------------|-------------------------|--------------|-------------------|-----------------|-------------------|---------------
+DATA_Sensor (3)  | 1-Wire Bus - 3 Geräte   | NO           | YES (3xTemp.)     | YES (2xTemp.)   | YES (2xTemp.)     |
+DATA_GND (4)     | Bezugs-GND für ADC      | NO           | YES               | YES             | YES               |
+VCC (5)          | Speisung Erweiterung    | YES          | YES (ext. Sensor) | YES             | YES (ext. Sensor) |
+ADC_IN (6)       | Eingang für analog Sig. | NO           | YES (ext. Sensor) | YES             | YES (ext. Sensor) |
+IN 1 (Klemme)    | Eingang pot.-Frei 2-36V | YES          | YES (ext. Sensor) | YES             | YES (ext. Sensor) |
+IN 2 (Klemme)    | Eingang pot.-Frei 2-36V | YES          | NO                | YES             | NO                |
+OUT 1 (Schn.Kl.) | Ausgang pot.-Frei 24V   | YES          | NO                | YES             | NO                |
+OUT 2 (Schn.Kl.) | Ausgang pot.-Frei 24V   | YES          | NO                | YES             | NO                |
  
 ***
