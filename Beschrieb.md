@@ -15,7 +15,7 @@ _Es lässt sich in für eine beliebige Anlage konfigurieren und bietet die Mögl
 
 ADC: <mark>Analog-to-Digital Converter</mark> -> Analog-Digital-Wandler: Umsetzung analoger Eingangssignale in einen digitalen Datenstrom zum Speichern oder Weiterverarbeiten.
 
-![Shelly UNI](https://www.shelly-support.eu/index.php?attachment/11350-shelly-uni-anschluss-2-png/)
+
 ### UNI-Breakout (RJ11/RJ12 6P6C Jack 4-Way Buss Breakout)
 
 **Anschlüsse**
