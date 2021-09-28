@@ -48,7 +48,7 @@ Das Gerät muss erkannt werden und ONLINE sein, um diesen Prozess erfolgreich ab
 
 ### Geräte-Watchdog
 
-Die Bindung überwacht die Verfügbarkeit des Geräts, sobald es ONLINE wird, indem sie periodische Statusanfragen an das Gerät sendet. Der Watchdog wird neu gestartet, wenn das Gerät ordnungsgemäß antwortet.
+Die Software überwacht die Verfügbarkeit des Geräts, sobald es ONLINE wird, indem sie periodische Statusanfragen an das Gerät sendet. Der Watchdog wird neu gestartet, wenn das Gerät ordnungsgemäß antwortet.
 
 Kommunikationsfehler werden je nach Gerätetyp behandelt:
 
@@ -64,7 +64,6 @@ Der Zeitraum wird je nach Gerätetyp und Konfiguration berechnet:
 
 Sobald der Timer abläuft, schaltet das Gerät auf OFFFLINE und die Bindung beginnt, das Gerät regelmäßig neu zu initialisieren. 
 
-Übersetzt mit www.DeepL.com/Translator (kostenlose Version)
 
 ## Sicherheit
 ![Installation, electrotechnical expertise](https://www.iso.org/obp/graphics/grs/40979e4a-aaa6-4564-bbfe-169131101e49_200.png)
